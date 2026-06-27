@@ -1,0 +1,7 @@
+from .user_repository import UserRepository
+from .customer_repository import CustomerRepository
+from .employee_repository import EmployeeRepository
+from .account_repository import AccountRepository
+from .transaction_repository import TransactionRepository
+from .beneficiary_repository import BeneficiaryRepository
+from .loan_repository import LoanRepository
